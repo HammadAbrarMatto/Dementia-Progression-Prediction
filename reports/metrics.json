@@ -1,0 +1,98 @@
+[
+  {
+    "model": "Logistic Regression",
+    "accuracy": 0.6873,
+    "accuracy_std": 0.0545,
+    "balanced_accuracy": 0.6259,
+    "balanced_accuracy_std": 0.0702,
+    "macro_f1": 0.6033,
+    "macro_f1_std": 0.0751,
+    "macro_auc": 0.8401,
+    "macro_auc_std": 0.0325,
+    "leaky_accuracy": 0.6371
+  },
+  {
+    "model": "Hybrid RPDPM + LogReg",
+    "accuracy": 0.69,
+    "accuracy_std": 0.0557,
+    "balanced_accuracy": 0.6311,
+    "balanced_accuracy_std": 0.0793,
+    "macro_f1": 0.6076,
+    "macro_f1_std": 0.0798,
+    "macro_auc": 0.8359,
+    "macro_auc_std": 0.0428,
+    "leaky_accuracy": 0.6613
+  },
+  {
+    "model": "Random Forest",
+    "accuracy": 0.6873,
+    "accuracy_std": 0.056,
+    "balanced_accuracy": 0.6316,
+    "balanced_accuracy_std": 0.0684,
+    "macro_f1": 0.6295,
+    "macro_f1_std": 0.0585,
+    "macro_auc": 0.8043,
+    "macro_auc_std": 0.0492,
+    "leaky_accuracy": 0.9355
+  },
+  {
+    "model": "Hybrid RPDPM + XGBoost",
+    "accuracy": 0.6577,
+    "accuracy_std": 0.0555,
+    "balanced_accuracy": 0.5888,
+    "balanced_accuracy_std": 0.0736,
+    "macro_f1": 0.5854,
+    "macro_f1_std": 0.0711,
+    "macro_auc": 0.8037,
+    "macro_auc_std": 0.0477,
+    "leaky_accuracy": 0.9032
+  },
+  {
+    "model": "XGBoost",
+    "accuracy": 0.6774,
+    "accuracy_std": 0.0513,
+    "balanced_accuracy": 0.6115,
+    "balanced_accuracy_std": 0.0492,
+    "macro_f1": 0.6083,
+    "macro_f1_std": 0.0519,
+    "macro_auc": 0.7961,
+    "macro_auc_std": 0.0395,
+    "leaky_accuracy": 0.8952
+  },
+  {
+    "model": "SVM (RBF)",
+    "accuracy": 0.6155,
+    "accuracy_std": 0.0519,
+    "balanced_accuracy": 0.5296,
+    "balanced_accuracy_std": 0.0601,
+    "macro_f1": 0.5328,
+    "macro_f1_std": 0.0633,
+    "macro_auc": 0.7878,
+    "macro_auc_std": 0.0428,
+    "leaky_accuracy": 0.8387
+  },
+  {
+    "model": "HistGradientBoosting",
+    "accuracy": 0.6569,
+    "accuracy_std": 0.0576,
+    "balanced_accuracy": 0.5962,
+    "balanced_accuracy_std": 0.0559,
+    "macro_f1": 0.5984,
+    "macro_f1_std": 0.0597,
+    "macro_auc": 0.7831,
+    "macro_auc_std": 0.0431,
+    "leaky_accuracy": 0.9274
+  },
+  {
+    "model": "Subject-aligned RPDPM",
+    "accuracy": 0.5133,
+    "accuracy_std": 0.048,
+    "balanced_accuracy": 0.5217,
+    "balanced_accuracy_std": 0.0615,
+    "macro_f1": 0.4451,
+    "macro_f1_std": 0.0515,
+    "macro_auc": 0.6784,
+    "macro_auc_std": 0.0557,
+    "leaky_accuracy": 0.5726
+  }
+]
